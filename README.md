@@ -48,3 +48,48 @@ pip install -r requirements.txt
 ```
 
 No external dataset download is required for the Iris experiment.
+
+## 2. Fashion-MNIST Clothing Classification
+
+A fully connected Artificial Neural Network for classifying
+grayscale clothing images into 10 fashion categories.
+
+### Dataset
+
+- Fashion-MNIST, available directly through TensorFlow/Keras
+- 48,000 training images
+- 12,000 validation images
+- 10,000 test images
+- 28 × 28 grayscale images
+- 10 clothing categories
+
+### Architecture
+
+Input (28 × 28) → Flatten (784) → Dense (128, ReLU) 
+→ Dense (64, ReLU) → Output (10, Softmax)
+
+### Model Performance
+
+| Metric | Test Result |
+|---|---:|
+| Test Accuracy | 87.15% |
+| Test Loss | 0.3570 |
+| Macro F1 | 0.8719 |
+
+### Training Curves
+
+![Training Curves](results/fashion_mnist/training_curves.png)
+
+### Confusion Matrix
+
+![Confusion Matrix](results/fashion_mnist/confusion_matrix.png)
+
+### Sample Predictions
+
+![Sample Predictions](results/fashion_mnist/sample_predictions.png)
+
+### Notebook
+
+[Fashion-MNIST ANN](notebooks/02_Fashion_MNIST_ANN.ipynb)
+
+No external dataset files or Google Drive access are required.

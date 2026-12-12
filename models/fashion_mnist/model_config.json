@@ -1,0 +1,35 @@
+{
+    "dataset": "Fashion-MNIST",
+    "framework": "TensorFlow/Keras",
+    "input_shape": [
+        28,
+        28
+    ],
+    "architecture": [
+        784,
+        128,
+        64,
+        10
+    ],
+    "classes": [
+        "T-shirt/top",
+        "Trouser",
+        "Pullover",
+        "Dress",
+        "Coat",
+        "Sandal",
+        "Shirt",
+        "Sneaker",
+        "Bag",
+        "Ankle boot"
+    ],
+    "normalization": "Pixel values divided by 255",
+    "seed": 42,
+    "training_samples": 48000,
+    "validation_samples": 12000,
+    "test_samples": 10000,
+    "epochs_trained": 9,
+    "best_epoch": 4,
+    "test_accuracy": 0.8715000152587891,
+    "test_loss": 0.3570093512535095
+}
