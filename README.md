@@ -93,3 +93,46 @@ Input (28 × 28) → Flatten (784) → Dense (128, ReLU)
 [Fashion-MNIST ANN](notebooks/02_Fashion_MNIST_ANN.ipynb)
 
 No external dataset files or Google Drive access are required.
+
+## 3. Apple Quality Classification
+
+An independent binary classification project comparing
+a traditional Logistic Regression baseline with a
+TensorFlow/Keras Artificial Neural Network.
+
+### Dataset
+
+[Apple Quality Dataset — Kaggle](https://www.kaggle.com/datasets/nelgiriyewithana/apple-quality)
+
+The dataset contains seven numerical features describing
+apple characteristics and two quality classes: good and bad.
+
+### Architecture
+
+Input (7) → Dense (32, Tanh) → Dense (16, Tanh)
+→ Output (1, Sigmoid)
+
+### Model Comparison
+
+| Model | Test Accuracy | Macro F1 | ROC-AUC |
+|---|---:|---:|---:|
+| Logistic Regression | 75.83% | 0.7578 | 0.8123 |
+| Keras ANN | 92.67% | 0.9267 | 0.9767 |
+
+### Training Curves
+
+![Training Curves](results/apple_quality/training_curves.png)
+
+### Confusion Matrices
+
+![Confusion Matrices](results/apple_quality/confusion_matrices.png)
+
+### ROC Curve
+
+![ROC Curve](results/apple_quality/roc_curve.png)
+
+### Notebook
+
+[Apple Quality ANN](notebooks/03_Apple_Quality_ANN.ipynb)
+
+The dataset is downloaded directly using KaggleHub.

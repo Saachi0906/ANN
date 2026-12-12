@@ -1,0 +1,37 @@
+{
+    "dataset": "Apple Quality",
+    "dataset_source": "nelgiriyewithana/apple-quality",
+    "features": [
+        "Size",
+        "Weight",
+        "Sweetness",
+        "Crunchiness",
+        "Juiciness",
+        "Ripeness",
+        "Acidity"
+    ],
+    "classes": [
+        "bad",
+        "good"
+    ],
+    "architecture": [
+        7,
+        32,
+        16,
+        1
+    ],
+    "activation": [
+        "tanh",
+        "tanh",
+        "sigmoid"
+    ],
+    "classification_threshold": 0.5,
+    "seed": 42,
+    "training_samples": 2800,
+    "validation_samples": 600,
+    "test_samples": 600,
+    "epochs_trained": 100,
+    "best_epoch": 100,
+    "test_accuracy": 0.9266666769981384,
+    "test_loss": 0.2035457342863083
+}
